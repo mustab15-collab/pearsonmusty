@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Languages - Sankofa Ghana</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="https://micahmandesign.com/wp-content/uploads/2019/06/thebrandghcolblackstar-copy.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV_lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .lang-hero { 
+            background: linear-gradient(rgba(0, 0, 0, 0.834),rgba(0, 0, 0, 0.749),rgba(0, 0, 0, 0.877)),url('https://www.culturesofwestafrica.com/wp-content/uploads/2024/07/Learn-about-Ghana-languages-768x504.jpg') ; 
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            height: 50vh; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            text-align: center; 
+            color: white; 
+            margin-top: 80px; 
+        }
+        body {
+            background-color: black;
+        }
+        .lang-hero h1 { font-size: 55px; margin-bottom: 15px; }
+        .lang-hero span { color: #f4c542; }
+        .lang-hero p { font-size: 20px; color: #bbb; margin-top: 10px; }
+        
+        .section { padding: 60px 40px; }
+        .section-light { 
+            background-color: #fafafa;
+            background-image: 
+                radial-gradient(circle at 25px 25px, rgba(244, 197, 66, 0.12) 2px, transparent 2px),
+                radial-gradient(circle at 75px 75px, rgba(0, 107, 63, 0.1) 2px, transparent 2px),
+                radial-gradient(circle at 125px 125px, rgba(200, 16, 46, 0.08) 2px, transparent 2px);
+            background-size: 150px 150px;
+        }
+        .section-gray { background: #f8f9fa; }
+        
+        .section-header { text-align: center; margin-bottom: 40px; }
+        .section-header h2 { font-size: 36px; color: #333; margin-bottom: 15px; }
+        .section-header h2 span { color: #f4c542; }
+        .section-header p { font-size: 18px; color: #666; max-width: 700px; margin: 0 auto; }
+        
+        .lang-grid { 
+            display: grid; 
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 25px; 
+            max-width: 1200px; 
+            margin: 0 auto; 
+        }
+        .lang-card { 
+            background: white; 
+            padding: 30px; 
+            border-radius: 15px; 
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08); 
+            transition: 0.3s;
+            text-align: center;
+        }
+        .lang-card:hover { transform: translateY(-8px); box-shadow: 0 10px 30px rgba(0,0,0,0.12); }
+        .lang-icon { 
+            width: 70px; 
+            height: 70px; 
+            background: linear-gradient(135deg, #f4c542, #e0b837); 
+            border-radius: 50%; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            margin: 0 auto 20px; 
+        }
+        .lang-icon i { font-size: 30px; color: white; }
+        .lang-card h3 { font-size: 22px; margin-bottom: 12px; color: #333; }
+        .lang-card p { font-size: 15px; color: #666; line-height: 1.6; margin-bottom: 15px; }
+        .lang-region { 
+            display: inline-block; 
+            background: #f4c542; 
+            color: white; 
+            padding: 6px 16px; 
+            border-radius: 20px; 
+            font-size: 13px; 
+            font-weight: 600; 
+        }
+        
+        .patriotism-section { 
+            /* background: linear-gradient(135deg, #f4c542 0%, #e0b837 100%);  */
+            /* background-color: black; */
+            padding: 60px 40px; 
+        }
+        .patriotism-section .section-header h2 { color: white; }
+        .patriotism-section .section-header p { color: rgba(255,255,255,0.9); }
+        
+        .patriotism-grid { 
+            display: grid; 
+            grid-template-columns: repeat(2, 1fr); 
+            gap: 20px; 
+            max-width: 1000px; 
+            margin: 0 auto; 
+        }
+        .patriotism-card { 
+            /* background: gold;  */
+            padding: 25px; 
+            border: 1px solid #f4c542;
+            border-radius: 12px; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+        }
+        .patriotism-card h3 { 
+            font-size: 18px; 
+            color: #f4c542; 
+            margin-bottom: 12px; 
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .patriotism-card h3 i { font-size: 22px; }
+        .patriotism-card ul { list-style: none; }
+        .patriotism-card ul li { 
+            font-size: 14px; 
+            color: white; 
+            margin-bottom: 8px; 
+            padding-left: 18px; 
+            position: relative; 
+        }
+        .patriotism-card ul li::before { 
+            content: '✓'; 
+            position: absolute; 
+            left: 0; 
+            color: #f4c542; 
+            font-weight: bold;
+        }
+        
+        .conclusion-box { 
+            text-align: center; 
+            max-width: 700px; 
+            margin: 40px auto 0; 
+            padding: 30px; 
+            background: rgba(255,255,255,0.15); 
+            border-radius: 15px; 
+        }
+        .conclusion-box i { font-size: 40px; color: white; margin-bottom: 15px; display: block; }
+        .conclusion-box p { font-size: 18px; color: white; line-height: 1.7; }
+        .conclusion-box strong { font-size: 20px; }
+        
+        .greetings-grid { 
+            display: grid; 
+            grid-template-columns: repeat(4, 1fr); 
+            gap: 20px; 
+            max-width: 1100px; 
+            margin: 0 auto; 
+        }
+        .greeting-card { 
+            background: white; 
+            padding: 25px; 
+            border-radius: 12px; 
+            text-align: center; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08); 
+            border-top: 4px solid #f4c542;
+        }
+        .greeting-lang { 
+            display: inline-block; 
+            background: #f4c542; 
+            color: white; 
+            padding: 6px 14px; 
+            border-radius: 20px; 
+            font-size: 12px; 
+            font-weight: 600; 
+            margin-bottom: 15px; 
+        }
+        .greeting-card h3 { font-size: 16px; color: #333; margin-bottom: 8px; }
+        .greeting-card p { font-size: 13px; color: #666; font-style: italic; }
+        
+        @media (max-width: 900px) { 
+            .lang-grid { grid-template-columns: repeat(2, 1fr); }
+            .greetings-grid { grid-template-columns: repeat(2, 1fr); }
+            .patriotism-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 600px) { 
+            .lang-grid, .greetings-grid { grid-template-columns: 1fr; }
+            .lang-hero h1 { font-size: 38px; }
+            .section-header h2 { font-size: 28px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="maiinn">
+        <header class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <div class="logoimg">
+                        <img src="images/Sankofa-removebg-preview.png" alt="" height="50px" width="50px"> 
+                    </div>
+                </a>
+                <div class="logoname">
+                    <h5>SANKOFA GHANA</h5>
+                </div>
+            </div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav id="nav-menu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <div class="dropdown">
+                                    <a href="culture.html" class="dropbtn">Cuture/Traditions ▾</a>
+                    <!-- <a href="culture.html" class="dropbtn" onclick="toggleDropdown(event)">Culture/Traditions ▾</a> -->
+                    <div class="dropdown-content">
+                        <a href="symbols.html">Symbolism & Arts</a>
+                        <a href="lang.html">Language & Communication</a>
+                        <a href="music.html">Performing Arts</a>
+                        <a href="dressing.html">Traditional Dressing</a>
+                    </div>
+                </div>
+                <a href="food.html">Food</a>
+                <!-- <a href="rites.html">Rite of Passages</a> -->
+                <a href="rites.html">Rite of Passages</a>
+                <a href="festivals.html">Festivals</a>
+                <a href="gallery.html">Gallery</a>
+                <!-- <a href="contact.html">Contact</a> -->
+                <a href="contact.html" class="nav-btn">Join the Movement</a>
+            </nav>
+        </header>
+    </div>
+
+    <section class="lang-hero">
+        <div>
+            <h1>OUR <span>LANGUAGES</span></h1>
+            <p>The voice of Ghanaian identity</p>
+        </div>
+    </section>
+
+    <section class="section section-light" id="languages">
+        <div class="section-header">
+            <h2>MAJOR <span>LANGUAGES</span></h2>
+            <p>Each language carries the unique identity and heritage of Ghana's diverse peoples</p>
+        </div>
+
+        <div class="lang-grid">
+            <div class="lang-card">
+                <div class="lang-icon"><i class="fa-solid fa-comments"></i></div>
+                <h3>Akan (Twi)</h3>
+                <p>The largest language group including Asante, Akuapem, Fante, and Bono peoples.</p>
+                <span class="lang-region">Central & Southern</span>
+            </div>
+            <div class="lang-card">
+                <div class="lang-icon"><i class="fa-solid fa-comments"></i></div>
+                <h3>Ga</h3>
+                <p>Spoken by the Ga people of Accra, one of Ghana's oldest ethnic groups.</p>
+                <span class="lang-region">Greater Accra</span>
+            </div>
+            <div class="lang-card">
+                <div class="lang-icon"><i class="fa-solid fa-comments"></i></div>
+                <h3>Ewe</h3>
+                <p>Tonal language spoken in the Volta Region with poetic expressions.</p>
+                <span class="lang-region">Volta Region</span>
+            </div>
+            <div class="lang-card">
+                <div class="lang-icon"><i class="fa-solid fa-comments"></i></div>
+                <h3>Dagbani</h3>
+                <p>Language of the Dagomba people with rich proverbs and traditions.</p>
+                <span class="lang-region">Northern Ghana</span>
+            </div>
+            <div class="lang-card">
+                <div class="lang-icon"><i class="fa-solid fa-comments"></i></div>
+                <h3>Hausa</h3>
+                <p>Widely spoken across Ghana, serves as market lingua franca.</p>
+                <span class="lang-region">Northern Ghana</span>
+            </div>
+            <div class="lang-card">
+                <div class="lang-icon"><i class="fa-solid fa-comments"></i></div>
+                <h3>Krobo</h3>
+                <p>Spoken by the Krobo people with unique rhythmic expressions.</p>
+                <span class="lang-region">Eastern Ghana</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="patriotism-section">
+        <div class="section-header">
+            <h2>LANGUAGE & <span>PATRIOTISM</span></h2>
+            <p>Language plays a very important role in culture and patriotism because it helps us express who we are as Ghanaians.</p>
+        </div>
+        
+        <div class="patriotism-grid">
+            <div class="patriotism-card">
+                <h3><i class="fa-solid fa-id-card"></i> 1. Language Shows Identity</h3>
+                <ul>
+                    <li>Our local languages (Twi, Ga, Ewe, Dagbani, etc.) show where we come from</li>
+                    <li>It helps people recognize us as Ghanaians</li>
+                </ul>
+            </div>
+            <div class="patriotism-card">
+                <h3><i class="fa-solid fa-book"></i> 2. Preserves Culture</h3>
+                <ul>
+                    <li>Language carries our stories, proverbs, songs, and traditions</li>
+                    <li>Without language, culture can be lost</li>
+                </ul>
+            </div>
+            <div class="patriotism-card">
+                <h3><i class="fa-solid fa-heart"></i> 3. Promotes Patriotism</h3>
+                <ul>
+                    <li>Speaking Ghanaian languages shows pride in our country</li>
+                    <li>It shows love for our national identity</li>
+                </ul>
+            </div>
+            <div class="patriotism-card">
+                <h3><i class="fa-solid fa-handshake"></i> 4. Improves Unity</h3>
+                <ul>
+                    <li>Even though we have many languages, they connect us as one nation</li>
+                    <li>Helps people understand and communicate across regions</li>
+                </ul>
+            </div>
+            <div class="patriotism-card" style="grid-column: span 2;">
+                <h3><i class="fa-solid fa-seedling"></i> 5. Passes Culture to Future Generations</h3>
+                <ul>
+                    <li>Children learn traditions through language</li>
+                    <li>Keeps Ghanaian heritage alive</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="conclusion-box">
+            <i class="fa-solid fa-star"></i>
+            <p><strong>Language is a key part of culture</strong> because it protects our identity, builds unity, and shows patriotism when we proudly speak and preserve our Ghanaian languages 🇬🇭</p>
+        </div>
+    </section>
+
+   
+ 
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-brand">
+            <div class="logo-section">
+                <img src="images/Sankofa-removebg-preview.png" alt="Sankofa Ghana">
+           
+                   <h4 class="hashtag">#SANKOFA GHANA <br> <br>#Ghana is not just a place. It is an identity.</h4>
+            </div>
+            <p>Celebrating the rich tapestry of Ghanaian culture and tradition. Together we preserve, together we thrive.</p>
+            <div class="footer-gov-logos">
+                <a href="https://ghanaculture.gov.gh/" target="_blank">
+                    <img src="https://ghanaculture.gov.gh/wp-content/uploads/2024/07/logo-demo.png" height="40px" alt="Ghana Culture">
+                </a>
+                <a href="https://www.ghana.gov.gh/ministries/66ff301772/" target="_blank">
+                    <img src="https://www.ghana.gov.gh/static/images/logos/gov-logo.png" height="40px" alt="Ghana Gov">
+                </a>
+            </div>
+        </div>
+        
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="culture.html">Culture/Traditions</a>
+            <a href="food.html">Food</a>
+            <a href="rites.html">Rite of Passages</a>
+            <a href="festivals.html">Festivals</a>
+        </div>
+        
+        <div class="footer-categories">
+            <h4>Explore</h4>
+            <ul>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="symbols.html">Adinkra Symbols</a></li>
+                <li><a href="lang.html">Languages</a></li>
+                <li><a href="dressing.html">Traditional Dressing</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-contact">
+            <h4>Get Involved</h4>
+            <p>Share your stories, volunteer for cultural projects, or connect with us to help preserve Ghanaian traditions.</p>
+                      <p><i class="fa-solid fa-envelope"></i> info.moi@moi.gov.gh</p>
+            <p><i class="fa-solid fa-phone"></i> 030 397 1125</p>
+               </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p align="">&copy; 2026 Sankofa Ghana. All rights reserved.</p>
+   
+    </div>
+</footer>
+
+<script>
+const hamburger = document.querySelector('.hamburger');
+const nav = document.querySelector('nav');
+
+hamburger.addEventListener('click', () => {
+  nav.classList.toggle('active');
+});
+</script>
+<script>
+const dropdown = document.querySelector('.dropdown');
+const dropbtn = document.querySelector('.dropbtn');
+
+dropbtn.addEventListener('click', (e) => {
+  if (window.innerWidth <= 768) {
+    e.preventDefault();
+    dropdown.classList.toggle('active');
+  }
+
+});
+</script>
+</script>
+</body>
+</html>
